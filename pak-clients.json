@@ -1,7 +1,7 @@
 {
     "format":  1,
-    "version":  "2026.12.24-1349",
-    "published":  "2026-12-24T12:49:06Z",
+    "version":  "2026.12.24-1519",
+    "published":  "2026-12-24T14:19:44Z",
     "note":  "PAK CLIENTS ZED\u0027S DEAD uniquement. Généré par PUBLIER_PAK_CLIENTS.ps1.",
     "files":  [
                   {
@@ -1143,6 +1143,18 @@
                       "size":  536,
                       "sha256":  "7F9897F5E48E6B4F355079BBD378C8D5BA0EF66ABA6C5473D185F442D8661A85",
                       "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/zzzzzzz_ZEDDEAD_REGISTRE_B27055356_CARBR49_999_P.sig"
+                  },
+                  {
+                      "name":  "zzzzzzz_ZEDDEAD_REGISTRE_B27055356_LAMR4_999_P.pak",
+                      "size":  53337135,
+                      "sha256":  "FB766002867C8B364FD05CE43579B66B7A14DECFD1FC348B89B28194A77778D4",
+                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/zzzzzzz_ZEDDEAD_REGISTRE_B27055356_LAMR4_999_P.pak"
+                  },
+                  {
+                      "name":  "zzzzzzz_ZEDDEAD_REGISTRE_B27055356_LAMR4_999_P.sig",
+                      "size":  536,
+                      "sha256":  "7F9897F5E48E6B4F355079BBD378C8D5BA0EF66ABA6C5473D185F442D8661A85",
+                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/zzzzzzz_ZEDDEAD_REGISTRE_B27055356_LAMR4_999_P.sig"
                   }
               ]
 }
