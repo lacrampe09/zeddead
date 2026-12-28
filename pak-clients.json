@@ -1,7 +1,7 @@
 {
     "format":  1,
-    "version":  "2026.12.28-1819",
-    "published":  "2026-12-28T17:19:33Z",
+    "version":  "2026.12.28-2039",
+    "published":  "2026-12-28T19:39:16Z",
     "note":  "PAK CLIENTS ZED\u0027S DEAD uniquement. Généré par PUBLIER_PAK_CLIENTS.ps1.",
     "files":  [
                   {
@@ -41,16 +41,28 @@
                       "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk904-ZEDDEAD_M1CARBINE_R3_P.sig"
                   },
                   {
-                      "name":  "pakchunk906-ZEDDEAD_MEGAPHONE_B27055356_R1_P.pak",
-                      "size":  54577350,
-                      "sha256":  "1C5E8F46EE566B4D97957C28554454E8D9A341E105D7A3165BAE7C5BC7489323",
-                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk906-ZEDDEAD_MEGAPHONE_B27055356_R1_P.pak"
+                      "name":  "pakchunk906-ZEDDEAD_MEGAPHONE_B27055356_R2_P.pak",
+                      "size":  54576911,
+                      "sha256":  "8ACAC5F2A1AD30F3BFC22918A09B59BBF96DBB28F85E340A9418C0A1A014BC34",
+                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk906-ZEDDEAD_MEGAPHONE_B27055356_R2_P.pak"
                   },
                   {
-                      "name":  "pakchunk906-ZEDDEAD_MEGAPHONE_B27055356_R1_P.sig",
+                      "name":  "pakchunk906-ZEDDEAD_MEGAPHONE_B27055356_R2_P.sig",
                       "size":  536,
                       "sha256":  "7F9897F5E48E6B4F355079BBD378C8D5BA0EF66ABA6C5473D185F442D8661A85",
-                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk906-ZEDDEAD_MEGAPHONE_B27055356_R1_P.sig"
+                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk906-ZEDDEAD_MEGAPHONE_B27055356_R2_P.sig"
+                  },
+                  {
+                      "name":  "pakchunk908-ZEDDEAD_BMPESSAI_R1_P.pak",
+                      "size":  47940838,
+                      "sha256":  "C2574934E122E99E5FFBD5596544C64E7B858253CBAB02F757C3A294427B65BF",
+                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk908-ZEDDEAD_BMPESSAI_R1_P.pak"
+                  },
+                  {
+                      "name":  "pakchunk908-ZEDDEAD_BMPESSAI_R1_P.sig",
+                      "size":  536,
+                      "sha256":  "7F9897F5E48E6B4F355079BBD378C8D5BA0EF66ABA6C5473D185F442D8661A85",
+                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk908-ZEDDEAD_BMPESSAI_R1_P.sig"
                   },
                   {
                       "name":  "pakchunk910-ZEDDEAD_PKP_R10_P.pak",
@@ -125,16 +137,16 @@
                       "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk918-ZEDDEAD_LASERPEQ_B27055356_R6_P.sig"
                   },
                   {
-                      "name":  "pakchunk919-ZEDDEAD_RADIO_B27055356_R10_P.pak",
-                      "size":  108228739,
-                      "sha256":  "21C79EE6CCE0357504F8F8D5C4FF005E374257F0E4D818BF28E3F9349EAD219D",
-                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk919-ZEDDEAD_RADIO_B27055356_R10_P.pak"
+                      "name":  "pakchunk919-ZEDDEAD_RADIO_B27055356_R11_P.pak",
+                      "size":  108228307,
+                      "sha256":  "C65D51BC03BA4B8D397C12E21F7F637D3FF25FBCD06F07A41E1961C7285E2894",
+                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk919-ZEDDEAD_RADIO_B27055356_R11_P.pak"
                   },
                   {
-                      "name":  "pakchunk919-ZEDDEAD_RADIO_B27055356_R10_P.sig",
+                      "name":  "pakchunk919-ZEDDEAD_RADIO_B27055356_R11_P.sig",
                       "size":  536,
                       "sha256":  "7F9897F5E48E6B4F355079BBD378C8D5BA0EF66ABA6C5473D185F442D8661A85",
-                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk919-ZEDDEAD_RADIO_B27055356_R10_P.sig"
+                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk919-ZEDDEAD_RADIO_B27055356_R11_P.sig"
                   },
                   {
                       "name":  "pakchunk920-ZEDDEAD_SCORPION_EVO3_R10_P.pak",
@@ -413,16 +425,16 @@
                       "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk961-ZEDDEAD_ZED_EOD_Suit_R10_P.sig"
                   },
                   {
-                      "name":  "pakchunk970-ZEDDEAD_BMP2_R46_P.pak",
-                      "size":  207624926,
-                      "sha256":  "938456E13883ACAAEA2AE10FC07BE54466C113641990D298E36A3EE66683D569",
-                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk970-ZEDDEAD_BMP2_R46_P.pak"
+                      "name":  "pakchunk970-ZEDDEAD_BMP2_R44_P.pak",
+                      "size":  207613238,
+                      "sha256":  "825AB543737A4C83A37CA7558E66125892F957EC52C6016A2D4EA46CE5B2E12B",
+                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk970-ZEDDEAD_BMP2_R44_P.pak"
                   },
                   {
-                      "name":  "pakchunk970-ZEDDEAD_BMP2_R46_P.sig",
+                      "name":  "pakchunk970-ZEDDEAD_BMP2_R44_P.sig",
                       "size":  536,
                       "sha256":  "7F9897F5E48E6B4F355079BBD378C8D5BA0EF66ABA6C5473D185F442D8661A85",
-                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk970-ZEDDEAD_BMP2_R46_P.sig"
+                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk970-ZEDDEAD_BMP2_R44_P.sig"
                   },
                   {
                       "name":  "pakchunk973-ZEDDEAD_ZED_SPETSNAZ_helmet_R3_P.pak",
@@ -1241,16 +1253,16 @@
                       "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/zzzzzzz_ZEDDEAD_MARCHANDS_B27055356_R4_P.sig"
                   },
                   {
-                      "name":  "zzzzzzz_ZEDDEAD_REGISTRE_B27055356_POSE67_999_P.pak",
-                      "size":  53431769,
-                      "sha256":  "42DE3E3420F2F81138892FCB2825DF8DAB0DAA8DC4A3CF5F16B61F1792C990A9",
-                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/zzzzzzz_ZEDDEAD_REGISTRE_B27055356_POSE67_999_P.pak"
+                      "name":  "zzzzzzz_ZEDDEAD_REGISTRE_B27055356_POSE72N_999_P.pak",
+                      "size":  54593610,
+                      "sha256":  "028B7A1619F49D27A7F37C6FFB0E9DA267CF1460212CA4F35BEE3055C658D7D9",
+                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/zzzzzzz_ZEDDEAD_REGISTRE_B27055356_POSE72N_999_P.pak"
                   },
                   {
-                      "name":  "zzzzzzz_ZEDDEAD_REGISTRE_B27055356_POSE67_999_P.sig",
+                      "name":  "zzzzzzz_ZEDDEAD_REGISTRE_B27055356_POSE72N_999_P.sig",
                       "size":  536,
                       "sha256":  "7F9897F5E48E6B4F355079BBD378C8D5BA0EF66ABA6C5473D185F442D8661A85",
-                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/zzzzzzz_ZEDDEAD_REGISTRE_B27055356_POSE67_999_P.sig"
+                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/zzzzzzz_ZEDDEAD_REGISTRE_B27055356_POSE72N_999_P.sig"
                   }
               ]
 }
