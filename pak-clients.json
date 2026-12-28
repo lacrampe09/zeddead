@@ -1,7 +1,7 @@
 {
     "format":  1,
-    "version":  "2026.12.28-2039",
-    "published":  "2026-12-28T19:39:16Z",
+    "version":  "2026.12.28-2045",
+    "published":  "2026-12-28T19:45:41Z",
     "note":  "PAK CLIENTS ZED\u0027S DEAD uniquement. Généré par PUBLIER_PAK_CLIENTS.ps1.",
     "files":  [
                   {
@@ -39,6 +39,18 @@
                       "size":  536,
                       "sha256":  "7F9897F5E48E6B4F355079BBD378C8D5BA0EF66ABA6C5473D185F442D8661A85",
                       "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk904-ZEDDEAD_M1CARBINE_R3_P.sig"
+                  },
+                  {
+                      "name":  "pakchunk906-ZEDDEAD_MEGAPHONE_B27055356_R1_P.pak",
+                      "size":  54577350,
+                      "sha256":  "1C5E8F46EE566B4D97957C28554454E8D9A341E105D7A3165BAE7C5BC7489323",
+                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk906-ZEDDEAD_MEGAPHONE_B27055356_R1_P.pak"
+                  },
+                  {
+                      "name":  "pakchunk906-ZEDDEAD_MEGAPHONE_B27055356_R1_P.sig",
+                      "size":  536,
+                      "sha256":  "7F9897F5E48E6B4F355079BBD378C8D5BA0EF66ABA6C5473D185F442D8661A85",
+                      "url":  "https://github.com/lacrampe09/zeddead/releases/download/pak-client/pakchunk906-ZEDDEAD_MEGAPHONE_B27055356_R1_P.sig"
                   },
                   {
                       "name":  "pakchunk906-ZEDDEAD_MEGAPHONE_B27055356_R2_P.pak",
